@@ -1,0 +1,251 @@
+/* TechZone admin layout stability after dynamic modules */
+
+html,
+body,
+.admin-layout,
+.admin-main {
+  max-width: 100%;
+  overflow-x: hidden;
+}
+
+.admin-main,
+.admin-content,
+.admin-dashboard-page,
+.panel,
+.card,
+.table-wrap,
+.dashboard-panel {
+  min-width: 0;
+}
+
+.admin-content {
+  width: 100%;
+}
+
+.admin-title,
+.page-header,
+.admin-dynamic-heading {
+  min-width: 0;
+}
+
+.admin-title h1,
+.page-title,
+.admin-dynamic-heading h2,
+.card-title {
+  overflow-wrap: anywhere;
+}
+
+.admin-grid,
+.admin-grid-wide {
+  grid-template-columns: minmax(280px, .42fr) minmax(0, 1fr);
+}
+
+.admin-grid > *,
+.admin-grid-wide > * {
+  min-width: 0;
+}
+
+.form-grid {
+  align-items: start;
+}
+
+.form-grid label,
+.admin-toolbar-form label,
+.inline-form label {
+  min-width: 0;
+}
+
+.form-grid input,
+.form-grid select,
+.form-grid textarea,
+.admin-toolbar-form input,
+.admin-toolbar-form select,
+.inline-form input,
+.inline-form select {
+  min-width: 0;
+  max-width: 100%;
+}
+
+.table-wrap,
+.dashboard-table-wrap,
+.table-responsive {
+  max-width: 100%;
+  overflow-x: auto;
+  -webkit-overflow-scrolling: touch;
+}
+
+.table-wrap table,
+.dashboard-table,
+.data-table {
+  width: 100%;
+  min-width: 760px;
+}
+
+.table-wrap th,
+.table-wrap td,
+.dashboard-table th,
+.dashboard-table td,
+.data-table th,
+.data-table td {
+  vertical-align: middle;
+}
+
+.table-wrap td,
+.dashboard-table td,
+.data-table td {
+  max-width: 320px;
+  overflow-wrap: anywhere;
+}
+
+.table-actions,
+.inline-form {
+  min-width: 0;
+}
+
+.table-actions .btn,
+.inline-form .btn {
+  flex: 0 0 auto;
+}
+
+.admin-image-grid {
+  grid-template-columns: repeat(auto-fill, minmax(150px, 1fr));
+}
+
+.admin-image-card {
+  min-width: 0;
+}
+
+.admin-image-card img,
+.dashboard-product-item img,
+.quick-view-modal img {
+  object-fit: contain;
+  object-position: center;
+  background: #f8fafc;
+}
+
+.admin-image-card img {
+  max-height: 180px;
+}
+
+.assigned-badges,
+.option-value-pills,
+.dynamic-option-head,
+.products-quick-actions {
+  min-width: 0;
+}
+
+.assigned-badge,
+.option-value-pill {
+  max-width: 100%;
+}
+
+.assigned-badge span,
+.option-value-pill {
+  overflow-wrap: anywhere;
+}
+
+.dashboard-chart-box {
+  min-width: 0;
+}
+
+.dashboard-chart-box canvas {
+  max-width: 100%;
+}
+
+.dashboard-actions a,
+.dashboard-stat-card,
+.dashboard-alert,
+.dashboard-feed-item,
+.dashboard-product-item {
+  min-width: 0;
+}
+
+.dashboard-actions span,
+.dashboard-stat-card span,
+.dashboard-stat-card strong,
+.dashboard-stat-card small,
+.dashboard-alert strong,
+.dashboard-alert small,
+.dashboard-feed-item strong,
+.dashboard-feed-item small,
+.dashboard-product-item strong,
+.dashboard-product-item small {
+  overflow-wrap: anywhere;
+}
+
+.admin-notification-panel {
+  max-width: calc(100vw - 24px);
+}
+
+.modal,
+.swal2-popup {
+  max-width: calc(100vw - 28px) !important;
+}
+
+@media (max-width: 1100px) {
+  .admin-grid,
+  .admin-grid-wide {
+    grid-template-columns: 1fr;
+  }
+
+  .admin-sidebar {
+    max-width: min(86vw, var(--sidebar-width));
+  }
+}
+
+@media (max-width: 768px) {
+  .admin-content {
+    padding: 20px 14px;
+  }
+
+  .admin-header {
+    max-width: 100vw;
+  }
+
+  .header-search {
+    min-width: 0;
+  }
+
+  .form-grid {
+    grid-template-columns: 1fr;
+  }
+
+  .admin-toolbar-form,
+  .admin-dynamic-heading,
+  .dynamic-option-head {
+    align-items: stretch;
+    flex-direction: column;
+  }
+
+  .table-wrap table,
+  .dashboard-table,
+  .data-table {
+    min-width: 680px;
+  }
+
+  .admin-image-grid {
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+  }
+
+  .dashboard-table-wrap {
+    margin-inline: -2px;
+  }
+}
+
+@media (max-width: 480px) {
+  .admin-header {
+    padding-inline: 10px;
+  }
+
+  .header-search {
+    width: clamp(138px, 45vw, 220px);
+  }
+
+  .admin-image-grid {
+    grid-template-columns: 1fr;
+  }
+
+  .dashboard-hero {
+    max-width: 100%;
+  }
+}
